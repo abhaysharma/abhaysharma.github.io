@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Abhay Sharma — educator, academic leader and technologist in Ottawa, Canada.">
+  <meta name="theme-color" content="#f5f4ef">
+  <title>Abhay Sharma</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f5f4ef;
+      --ink: #152b2c;
+      --muted: #526566;
+      --accent: #145c5b;
+      --line: #d7dfdb;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      padding: 2rem 1.5rem;
+    }
+    main { width: min(100%, 38rem); text-align: center; }
+    .portrait {
+      position: relative;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 2.25rem;
+      width: 10.5rem;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: var(--ink);
+      color: var(--paper);
+      font-family: Georgia, serif;
+      font-size: 3rem;
+      font-weight: 400;
+      outline: 1px solid var(--line);
+      outline-offset: .6rem;
+      overflow: hidden;
+    }
+    .portrait img {
+      position: absolute; inset: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      border-radius: inherit;
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(3rem, 9vw, 5.25rem);
+      font-weight: 400;
+      line-height: 1.04;
+      letter-spacing: -.065em;
+    }
+    p {
+      margin: 1rem 0 2rem;
+      color: var(--muted);
+      font-size: clamp(.98rem, 2.8vw, 1.15rem);
+      line-height: 1.6;
+    }
+    a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 3.25rem;
+      gap: .65rem;
+      padding: .85rem 1.5rem;
+      background: var(--accent);
+      color: white;
+      border-radius: 100px;
+      text-decoration: none;
+      font-weight: 650;
+      transition: background .2s ease, transform .2s ease;
+    }
+    a:hover { background: #104746; transform: translateY(-2px); }
+    a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+    .linkedin-icon {
+      font-family: Arial, sans-serif;
+      font-size: 1.05rem;
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -.08em;
+      border: 1.5px solid currentColor;
+      border-radius: 3px;
+      padding: .13em .22em .15em .14em;
+    }
+    @media (prefers-reduced-motion: reduce) { a { transition: none; } a:hover { transform: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="portrait" aria-hidden="true">AS<!-- Add profile.jpg here when the LinkedIn photo has been provided. --></div>
+    <h1>Abhay Sharma</h1>
+    <p>Educator &middot; Academic leader &middot; Technologist<br>Ottawa, Canada</p>
+    <a href="https://www.linkedin.com/in/abhaynanak/"><span class="linkedin-icon" aria-hidden="true">in</span>Connect on LinkedIn</a>
+  </main>
+</body>
+</html>
